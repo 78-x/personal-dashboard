@@ -1,0 +1,14 @@
+<rss version="2.0"><channel><title>Synthetic technology</title>
+<item><title>Fixture: Repair cafe reopens</title><link>https://example.invalid/technology-1</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Robotics club builds a rover</title><link>https://example.invalid/technology-2</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Library lends sensors</title><link>https://example.invalid/technology-3</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: A guide to quieter keyboards</title><link>https://example.invalid/technology-4</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Inside a solar charger</title><link>https://example.invalid/technology-5</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Community mesh network</title><link>https://example.invalid/technology-6</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Designing a pocket radio</title><link>https://example.invalid/technology-7</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Mapping accessible trails</title><link>https://example.invalid/technology-8</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Open hardware fair</title><link>https://example.invalid/technology-9</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Building a smart garden</title><link>https://example.invalid/technology-10</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Digital archives workshop</title><link>https://example.invalid/technology-11</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: Students design a weather station</title><link>https://example.invalid/technology-12</link><pubDate>{{DATE}}</pubDate></item>
+</channel></rss>

@@ -1,0 +1,5 @@
+<rss version="2.0"><channel><title>Synthetic world</title>
+<item><title>Fixture: Coastal towns exchange ideas</title><link>https://example.invalid/world-1</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: City hosts a cultural festival</title><link>https://example.invalid/world-2</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: International youth orchestra meets</title><link>https://example.invalid/world-3</link><pubDate>{{DATE}}</pubDate></item>
+</channel></rss>

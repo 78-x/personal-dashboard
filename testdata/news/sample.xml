@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<rss version="2.0"><channel><title>Offline examples</title>
+<item><title>Fixture: Students build a model telescope</title><link>https://example.invalid/telescope</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: A tour of the night sky</title><link>https://example.invalid/night</link><pubDate>{{DATE}}</pubDate></item>
+<item><title>Fixture: A field guide to pond life</title><link>https://example.invalid/science-1</link><pubDate>{{DATE}}</pubDate></item>
+</channel></rss>
